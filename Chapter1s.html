@@ -254,22 +254,215 @@ are very expensive for organizations.
 <li>Manual deployments</li>
 
 <li>Approval chains</li>
-
-<ul><li> is very expensive for organizations.</li></ul></ul>
+</ul>
+<p>is very expensive for organizations.</p>
 
 <hr>
 
 <h2>8. The Agile Wheel of Wheels</h2>
 <img src="images/AgileWheel.webp" alt="Agile Wheel" style="max-width:720px; height:auto; display:block;">
 <p>
-Agile development operates in multiple cycles:
+Agile development follows different approaches for organizing and managing
+    software development work. The three commonly used approaches are Kanban,
+    Scrum, and SAFe.
 </p>
 
 <ul>
-    <li><strong>Kanban</strong> – Daily or 24-hour cycles</li>
-    <li><strong>Scrum</strong> – 2–4 week sprints</li>
-    <li><strong>SAFe</strong> – Large program-level cycles</li>
+    <li><strong>Kanban</strong> – Daily or 24-hour cycles: Operations and support teams review priorities daily to resolve urgent issues within a day.</li>
+    <li><strong>Scrum</strong> – 2–4 week sprints: Development teams work in fixed sprints to deliver new features every few weeks.
+    <li><strong>SAFe</strong> – Large program-level cycles: Large enterprise programs align multiple teams to plan and deliver big business goals over a few months.
+</li>
 </ul>
+
+<h4>A. Kanban</h4>
+
+<ul>
+    <li>Kanban manages work using a visual board.</li>
+    <li>Tasks move through stages such as To Do, In Progress, Testing, and Done.</li>
+    <li>There are no fixed-length sprints.</li>
+    <li>Work is taken up continuously based on team capacity.</li>
+    <li>Completed features and bug fixes can be delivered continuously.</li>
+</ul>
+
+<img src="images/Kanban.jfif" alt="A description of the image" style="max-width:720px; height:auto; display:block;">
+
+
+<p><strong>Example:</strong> A developer fixes a bug today, tests it, and deploys it without waiting for the end of a sprint.</p>
+
+<h4>B. Scrum – Time-Boxed Sprints</h4>
+
+<ul>
+    <li>Scrum divides development into fixed-length iterations called sprints.</li>
+    <li>A sprint usually lasts 2–4 weeks (often two weeks).</li>
+    <li>Each sprint starts with Sprint Planning.</li>
+    <li>Developers work on selected tasks and conduct daily Scrum meetings.</li>
+    <li>At the end of the sprint, the team demonstrates the completed work and conducts a retrospective.</li>
+</ul>
+<img src="images/Scrum.jfif" alt="A description of the image" style="max-width:720px; height:auto; display:block;">
+<ul>
+    <li><b>Product Backlog:</b> The master to-do list for the entire project, managed by the Product Owner.</li>
+    <li><b>Sprint Planning:</b> A meeting at the start of a cycle where the team selects the highest-priority items from the Product Backlog to work on next.</li>
+    <li><b>Sprint Backlog:</b> The specific list of tasks the development team commits to finishing during the current Sprint.</li>
+    <li><b>Daily Scrum(24 hours):</b> A short, 15-minute daily stand-up meeting held every 24 hours so the team can sync on progress and clear blockers.</li>
+    <li><b>Sprint (1-4 Weeks):</b>The core development cycle where the team builds the selected features. "1–4 Weeks," which is the standard length of a Sprint.</li>
+    <li><b>Sprint Result (Sub-product, Increment):</b> The working, usable piece of software delivered at the end of the Sprint.</li>
+    <li><b>Sprint Review:</b> A meeting at the end of the Sprint where the team demonstrates the finished increment to stakeholders and collects feedback to update the Product Backlog.</li>
+    <li><b>Sprint Retrospective:</b> An internal team meeting held after the Sprint Review to reflect on how they worked together and identify process improvements for the next Sprint..</li>
+
+
+</ul>
+<p><strong>Example:</strong> A team plans a login module, develops and tests it during a two-week sprint, and delivers the working feature at the end.</p>
+
+<h4>C. SAFe – Enterprise-Level Agile Development</h4>
+
+<ul>
+    <li>SAFe stands for Scaled Agile Framework.</li>
+    <li>It is used when multiple Agile teams work together on a large software product or system.</li>
+    <li>Teams coordinate their work through an Agile Release Train (ART).</li>
+    <li>Work is organized into Program Increments (PIs), commonly lasting 8–12 weeks.</li>
+    <li>PI Planning helps multiple teams coordinate objectives, dependencies, and delivery schedules.</li>
+</ul>
+
+<img src="images/SAFe.jfif" alt="A description of the image" style="max-width:720px; height:auto; display:block;">
+
+<p><strong>Example:</strong> A banking application may have separate teams for payments, authentication, security, and reporting. SAFe helps coordinate their development and integration.</p>
+
+<h2>2. Comparison of Kanban, Scrum, and SAFe</h2>
+
+<table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+        <th>Feature</th>
+        <th>Kanban</th>
+        <th>Scrum</th>
+        <th>SAFe</th>
+    </tr>
+    <tr>
+        <td>Main Approach</td>
+        <td>Continuous workflow</td>
+        <td>Sprint-based development</td>
+        <td>Coordinated enterprise Agile</td>
+    </tr>
+    <tr>
+        <td>Work Cycle</td>
+        <td>Continuous</td>
+        <td>2–4 weeks</td>
+        <td>PI: typically 8–12 weeks</td>
+    </tr>
+    <tr>
+        <td>Planning</td>
+        <td>Continuous</td>
+        <td>Sprint Planning</td>
+        <td>PI Planning</td>
+    </tr>
+    <tr>
+        <td>Work Management</td>
+        <td>Kanban Board</td>
+        <td>Product/Sprint Backlog</td>
+        <td>Multiple Team Backlogs</td>
+    </tr>
+    <tr>
+        <td>Team Structure</td>
+        <td>Usually individual teams</td>
+        <td>Scrum Teams</td>
+        <td>Multiple Agile Teams</td>
+    </tr>
+    <tr>
+        <td>Delivery</td>
+        <td>Continuous</td>
+        <td>Each sprint produces an increment</td>
+        <td>Coordinated releases</td>
+    </tr>
+</table>
+
+<p>
+    <strong>Note:</strong> Kanban does not have a mandatory 24-hour development
+    cycle. Daily meetings may be conducted, but work flows continuously.
+    Similarly, SAFe's Program Increment is a planning and coordination interval,
+    not a requirement to deploy only once every PI.
+</p>
+
+<h2>3. How Does DevOps Support Different Agile Approaches?</h2>
+
+<p>
+    DevOps bridges development and operations through automation and collaboration.
+    Regardless of whether a team follows Kanban, Scrum, or SAFe, DevOps provides
+    common capabilities:
+</p>
+
+<ol>
+    <li><strong>Continuous Integration (CI):</strong> Automatically integrates developers' code changes into a shared repository.</li>
+    <li><strong>Continuous Testing:</strong> Automatically tests code to identify defects.</li>
+    <li><strong>Continuous Delivery (CD):</strong> Keeps software ready for release.</li>
+    <li><strong>Continuous Deployment:</strong> Automatically deploys changes to production when configured.</li>
+    <li><strong>Continuous Monitoring:</strong> Monitors application performance and identifies problems.</li>
+    <li><strong>Continuous Feedback:</strong> Collects feedback from users and operations teams for improvement.</li>
+</ol>
+
+
+
+<h3>How DevOps Supports Different Agile Approaches</h3>
+
+<pre>
+            Agile Development Approaches
+                       |
+          +------------+------------+
+          |            |            |
+       Kanban        Scrum         SAFe
+          |            |            |
+     Continuous     2-4 Week     Program
+        Flow         Sprints    Increments
+          |            |            |
+          +------------+------------+
+                       |
+                 DevOps Practices
+                       |
+          +------------+------------+
+          |            |            |
+         CI       Automated       CD
+                   Testing
+          |            |            |
+          +------------+------------+
+                       |
+             Monitoring and Feedback
+                       |
+                       v
+          Fast and Reliable Software
+                   Delivery
+</pre>
+
+<p>
+    <strong>Key Idea:</strong> Agile determines how development work is organized,
+    while DevOps enables how software is built, tested, delivered, deployed,
+    and monitored.
+</p>
+
+<h2>4. Practical Example: Online Shopping Application</h2>
+
+<p>Suppose a company is developing an online shopping application.</p>
+
+<ul>
+    <li><strong>Kanban:</strong> A developer fixes a payment failure bug. The fix moves through development, testing, and deployment as soon as it is ready.</li>
+    <li><strong>Scrum:</strong> A team develops the shopping cart feature during a two-week sprint. DevOps automatically builds and tests the code whenever developers commit changes.</li>
+    <li><strong>SAFe:</strong> Multiple teams develop payments, orders, inventory, and delivery modules. DevOps automates integration and testing across these teams to support coordinated releases.</li>
+</ul>
+
+<p>
+    Thus, DevOps adapts to the development workflow rather than forcing teams
+    to follow a particular development cycle.
+</p>
+
+<h2>5. Summary</h2>
+
+<ul>
+    <li><strong>Agile:</strong> How we organize and manage software development.</li>
+    <li><strong>DevOps:</strong> How we automate and coordinate development and operations.</li>
+    <li><strong>CI/CD:</strong> How we automate software integration, testing, and delivery.</li>
+</ul>
+
+<p>
+    DevOps supports all Agile approaches by enabling teams to deliver software
+    quickly, reliably, and continuously.
+</p>
 
 
 <p>DevOps must support all these cycles.</p>
